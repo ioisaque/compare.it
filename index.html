@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparador de Código</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <main class="principal">
+
+    <article id="card" class="tipo-card tipo-padrao">
+      <header class="tipo-cabecalho">
+        <div class="tipo-marca">
+          <span id="logo-wrap" aria-hidden="true"></span>
+          <h2 id="titulo-tipo">Comparador</h2>
+        </div>
+        <span id="badge" class="badge badge-pendente">vazio</span>
+      </header>
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Arrastar ou selecionar arquivo de código">
+        <input type="file" id="file-b" accept=".html,.htm,.css,.js" hidden>
+        <svg class="drop-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M12 16V4m0 0 4 4m-4-4-4 4M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1"/>
+        </svg>
+        <p id="drop-titulo" class="drop-titulo">Arraste seu arquivo aqui</p>
+        <p id="drop-sub" class="drop-sub">HTML, CSS ou JavaScript — ou clique para selecionar</p>
+      </div>
+      <textarea id="editor-b" class="tipo-editor" placeholder="Cole seu código aqui..." spellcheck="false"></textarea>
+      <div id="diff-painel" class="diff-painel diff-oculto"></div>
+      <textarea id="html-a" hidden aria-hidden="true" tabindex="-1"></textarea>
+      <textarea id="css-a" hidden aria-hidden="true" tabindex="-1"></textarea>
+      <textarea id="js-a" hidden aria-hidden="true" tabindex="-1"></textarea>
+    </article>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
